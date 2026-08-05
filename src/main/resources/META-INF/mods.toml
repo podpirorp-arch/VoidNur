@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="voidnur"
+version="1.0.0"
+displayName="VoidNur"
+credits="Developed by VoidNur Team"
+authors="YourName"
+description="VoidNur — легковесный клиент для Minecraft 1.16.5 с тёмной эстетикой и мощными модулями."
+
+[[dependencies.voidnur]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.voidnur]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
